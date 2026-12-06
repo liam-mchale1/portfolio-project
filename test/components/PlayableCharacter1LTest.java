@@ -1,6 +1,7 @@
 package components;
 
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertNotSame;
 
 import org.junit.Test;
 
@@ -22,5 +23,56 @@ public class PlayableCharacter1LTest {
     @Test
     public void testSetLevel() {
         PlayableCharacter character = new PlayableCharacter1L();
+        character.setTrait(Trait.STRENGTH, 3);
+        character.setTrait(Trait.INTELLIGENCE, 4);
+        character.setTrait(Trait.SPEED, 5);
+        character.setLevel(7);
+        assertEquals(7, character.level());
+        assertEquals(3, character.traitValue(Trait.STRENGTH));
+        assertEquals(4, character.traitValue(Trait.INTELLIGENCE));
+        assertEquals(5, character.traitValue(Trait.SPEED));
+    }
+
+    @Test
+    public void testSetTrait() {
+        PlayableCharacter character = new PlayableCharacter1L();
+        character.setTrait(Trait.STRENGTH, 3);
+        character.setTrait(Trait.INTELLIGENCE, 4);
+        character.setTrait(Trait.SPEED, 5);
+        character.setLevel(7);
+        character.setTrait(Trait.STRENGTH, 6);
+        assertEquals(7, character.level());
+        assertEquals(6, character.traitValue(Trait.STRENGTH));
+        assertEquals(4, character.traitValue(Trait.INTELLIGENCE));
+        assertEquals(5, character.traitValue(Trait.SPEED));
+    }
+
+    @Test
+    public void testClear() {
+        PlayableCharacter character = new PlayableCharacter1L();
+        character.setTrait(Trait.STRENGTH, 3);
+        character.setTrait(Trait.INTELLIGENCE, 4);
+        character.setTrait(Trait.SPEED, 5);
+        character.setLevel(7);
+        character.clear();
+        assertEquals(1, character.level());
+        assertEquals(0, character.traitValue(Trait.STRENGTH));
+        assertEquals(0, character.traitValue(Trait.INTELLIGENCE));
+        assertEquals(0, character.traitValue(Trait.SPEED));
+    }
+
+    @Test
+    public void testNewInstance() {
+        PlayableCharacter character = new PlayableCharacter1L();
+        character.setTrait(Trait.STRENGTH, 3);
+        character.setLevel(7);
+        PlayableCharacter character2 = character.newInstance();
+        assertEquals(1, character2.level());
+        assertEquals(0, character2.traitValue(Trait.STRENGTH));
+        assertEquals(0, character2.traitValue(Trait.INTELLIGENCE));
+        assertEquals(0, character2.traitValue(Trait.SPEED));
+        assertEquals(7, character.level());
+        assertEquals(3, character.traitValue(Trait.STRENGTH));
+        assertNotSame(character, character2);
     }
 }

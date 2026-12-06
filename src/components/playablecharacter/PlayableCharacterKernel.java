@@ -32,7 +32,7 @@ public interface PlayableCharacterKernel extends Standard<PlayableCharacter> {
      *            The numerical value the trait will be set at
      * @updates this
      *
-     * @requires trait != null and value >= 0
+     * @requires value >= 0
      *
      * @ensures this.traitValue(trait) = value and [all other traits and
      *          character level are unchanged]
@@ -46,8 +46,6 @@ public interface PlayableCharacterKernel extends Standard<PlayableCharacter> {
      *            The trait that the value will be read from
      *
      * @return The value assigned to the trait
-     *
-     * @requires trait != null
      *
      * @ensures traitValue = [the value of the selected trait]
      *

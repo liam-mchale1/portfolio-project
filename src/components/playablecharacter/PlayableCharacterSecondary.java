@@ -15,7 +15,6 @@ public abstract class PlayableCharacterSecondary implements PlayableCharacter {
 
     @Override
     public void increaseTrait(Trait trait, int amount) {
-        assert trait != null : "Violation of: trait != null";
         assert amount > 0 : "Violation of: amount > 0";
         int traitValue = this.traitValue(trait);
         assert amount <= Integer.MAX_VALUE

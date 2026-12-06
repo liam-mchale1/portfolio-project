@@ -29,8 +29,7 @@ public interface PlayableCharacter extends PlayableCharacterKernel {
      *            The amount the trait needs to be increased by
      * @updates this
      *
-     * @requires amount > 0 and trait != null and this.traitValue + amount <=
-     *           Integer.MAX_VALUE
+     * @requires amount > 0 and this.traitValue + amount <= Integer.MAX_VALUE
      * @ensures this.traitValue(trait) = #this.traitValue(trait) + amount and
      *          [all other trait values and the level are unchanged]
      */

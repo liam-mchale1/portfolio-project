@@ -1,5 +1,22 @@
 package components.playablecharacter;
 
+/**
+ *
+ * PlayableCharacter1L represented by four ints, the level and three traits.
+ *
+ * @convention <pre>
+ * $this.level >= 1 and
+ * $this.strength >= 0 and
+ * $this.intelligence >- 0 and
+ * $this.speed >= 0
+ * </pre>
+ * @correspondence <pre>
+ * [this character's level and traits equal this.level,
+ *                 this.strength, this.intelligence, and this.speed]
+ * </pre>
+ *
+ * @author Liam McHale
+ */
 public class PlayableCharacter1L extends PlayableCharacterSecondary {
 
     private int level;
@@ -30,7 +47,6 @@ public class PlayableCharacter1L extends PlayableCharacterSecondary {
 
     @Override
     public void transferFrom(PlayableCharacter old) {
-        assert old != null : "Violation of: old != null";
         assert old != this : "Violation of: old != this";
         this.level = old.level();
         this.strength = old.traitValue(Trait.STRENGTH);
@@ -52,7 +68,6 @@ public class PlayableCharacter1L extends PlayableCharacterSecondary {
 
     @Override
     public int traitValue(Trait trait) {
-        assert trait != null : "Violation of: trait != null";
         int value;
         if (trait.equals(Trait.INTELLIGENCE)) {
             value = this.intelligence;
@@ -66,7 +81,6 @@ public class PlayableCharacter1L extends PlayableCharacterSecondary {
 
     @Override
     public void setTrait(Trait trait, int value) {
-        assert trait != null : "Violation of: trait != null";
         assert value >= 0 : "Violation of: value >= 0";
         if (trait.equals(Trait.INTELLIGENCE)) {
             this.intelligence = value;
