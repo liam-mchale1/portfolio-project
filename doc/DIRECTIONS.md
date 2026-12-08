@@ -76,18 +76,18 @@ a few sentences per question would be ideal.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-I think that the portfolio project was very useful because instead of how projects and homeworks are given, with a skeleton that we must fill out, this project forces us to create every part of a file and component ourselves, and gives us a deeper understanding on what we are actually doing.
+<!-- TODO: discuss -->
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-Yes. I found it difficult at times to recall how to write contracts, as they can be wordy at times and I find them hard to understand and I don't have much experience writing them myself. To address this, I looked back at previous projects and homeworks and looked at the contracts that were already written for us and essentially copied the style of those to the best of my ability while changing parts to fit my component.
+<!-- TODO: discuss -->
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-I think I do enjoy the process of software development but I'm still looking for a greater goal within the field. I think as I continue experimenting with different things on my own as well as learning more use cases in coursework I can find a niche within the field that I feel comfortable working in.
+<!-- TODO: discuss -->
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -95,27 +95,25 @@ I think I do enjoy the process of software development but I'm still looking for
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-I gained the ability to confidently write the frameworks of java files and contracts. Before I was confident in my ability to implement methods and test cases but hadn't really worked on the actual skeletons surrounding them.
+<!-- TODO: discuss -->
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-Created my own Java component from scratch using the OSU component style
-Separated kernel methods from secondary, enhanced methods
-Wrote effective JUnit test cases
+<!-- TODO: discuss -->
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-I think that I am still very interested in game development as a career path, as outside of this portfolio project I am working on developing my own game. I'm not sure if this component will be effective if I were to implement it into my own game, but if not, the project still provided me with useful experience that I will carry into the future.
+<!-- TODO: discuss -->
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-I think it is important that I stay focused on working on the game that I currently have in development. Aside from this I should continue to stay involved with clubs on campus involved with my career to make useful connections and learn new skills. I think it could be helpful to contact professors in the field as well as some club leaders to seek advice from.
+<!-- TODO: discuss -->
 
 ## Assignment Advice
 
