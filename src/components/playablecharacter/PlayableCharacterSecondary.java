@@ -40,18 +40,21 @@ public abstract class PlayableCharacterSecondary implements PlayableCharacter {
 
     @Override
     public boolean equals(Object obj) {
-        boolean isEqual = false;
-        if (obj instanceof PlayableCharacter) {
+        if (obj == this) {
+            return true;
+        } else if (obj == null) {
+            return false;
+        } else if (obj instanceof PlayableCharacter) {
             PlayableCharacter other = (PlayableCharacter) obj;
-            isEqual = this.level() == other.level()
+            return (this.level() == other.level()
                     && this.traitValue(Trait.STRENGTH) == other
                             .traitValue(Trait.STRENGTH)
                     && this.traitValue(Trait.SPEED) == other
                             .traitValue(Trait.SPEED)
                     && this.traitValue(Trait.INTELLIGENCE) == other
-                            .traitValue(Trait.INTELLIGENCE);
+                            .traitValue(Trait.INTELLIGENCE));
         }
-        return isEqual;
+        return false;
     }
 
     @Override

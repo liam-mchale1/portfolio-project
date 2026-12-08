@@ -24,6 +24,9 @@ public class PlayableCharacter1L extends PlayableCharacterSecondary {
     private int intelligence;
     private int speed;
 
+    /**
+     * Creator of initial representation.
+     */
     private void createNewRep() {
         this.level = 1;
         this.strength = 0;
@@ -31,6 +34,9 @@ public class PlayableCharacter1L extends PlayableCharacterSecondary {
         this.speed = 0;
     }
 
+    /**
+     * No-argument constructor.
+     */
     public PlayableCharacter1L() {
         this.createNewRep();
     }
@@ -42,7 +48,12 @@ public class PlayableCharacter1L extends PlayableCharacterSecondary {
 
     @Override
     public PlayableCharacter newInstance() {
-        return new PlayableCharacter1L();
+        try {
+            return this.getClass().getConstructor().newInstance();
+        } catch (ReflectiveOperationException e) {
+            throw new AssertionError(
+                    "Cannot construct object of type " + this.getClass());
+        }
     }
 
     @Override
